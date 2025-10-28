@@ -1,0 +1,1 @@
+# stash-self-install-demo
